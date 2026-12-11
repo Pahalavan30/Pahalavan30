@@ -7,6 +7,8 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Melbourne-Australia-2c5364?style=flat-square&logo=googlemaps&logoColor=white" />
   <img src="https://img.shields.io/badge/Graduating-mid--2027-2c5364?style=flat-square&logo=bookstack&logoColor=white" />
+  <a href="https://pahalavankandeepan.vercel.app"><img src="https://img.shields.io/badge/Portfolio-pahalavankandeepan.vercel.app-36BCF7?style=flat-square&logo=vercel&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/pahalavan-kandeepan-380205345"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:pahalavankandeepan@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-36BCF7?style=flat-square&logo=gmail&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=Pahalavan30&label=Profile%20views&color=2c5364&style=flat-square" />
 </p>
